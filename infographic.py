@@ -124,8 +124,8 @@ def render(d, path="dossier.png", story=False):
     for i, (label, key) in enumerate([("Бизнес", "color"), ("Этичность", "ethics"), ("Ниша", "niche"), ("Безопасность", "safety")]):
         x = 40 + i * 252
         card(x, 1120, 244, 130)
-        text(x + 122, 1158, label, 15, GREY, ha="center")
-        text(x + 122, 1204, _wrap(d.get(key) or "Не ясно", 13, 2), 17, weight="bold", ha="center")
+        text(x + 122, 1146, label, 15, GREY, ha="center")
+        text(x + 122, 1203, _wrap(d.get(key) or "Не ясно", 13, 2), 17, weight="bold", ha="center")
 
     if story:
         text(540, 1302, "Только открытые данные. Оценка дела, а не человека.", 13, GREY, ha="center")
